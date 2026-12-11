@@ -2174,3 +2174,6 @@ body.infinite-loop .back-to-top {
   display: none !important;
 }
 
+
+/* Cegah elemen animasi melebarkan halaman di HP */
+main { overflow-x: clip; }
