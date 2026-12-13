@@ -47,7 +47,7 @@ Website portofolio satu halaman milik **Muhammad Faris**, siswa SMK jurusan PPLG
 | 🖱️ | Kursor kustom | Dilengkapi tombol magnetik dan kartu miring 3D |
 | 🎞️ | Animasi scroll | Reveal, bilah keahlian, penghitung angka, dan teks acak |
 | 🔁 | Infinite scroll | Halaman berulang mulus dari bawah kembali ke atas |
-| 🗂️ | Filter proyek | Semua, Game, Web, Mobile, dan Design |
+| 🗂️ | Filter proyek | Semua, Game, Web, dan Mobile |
 | 💬 | Form kontak | Tervalidasi, lalu diteruskan ke WhatsApp |
 | 📱 | Responsif | Menyesuaikan desktop, tablet, dan HP |
 
@@ -70,6 +70,21 @@ cd portofolio
 ```
 
 Buka `index.html` langsung di browser, atau gunakan ekstensi **Live Server** di VS Code.
+
+## 🧩 Proyek yang Ditampilkan
+
+| Proyek | Kategori | Teknologi |
+| --- | --- | --- |
+| [Snake Game](https://github.com/Faris-IT/snake-game) | Game | JavaScript, HTML, CSS |
+| [Colony Game](https://github.com/Faris-IT/colony-game) | Game | JavaScript, SVG |
+| [Circuit Game](https://github.com/Faris-IT/circuit-game) | Game | JavaScript |
+| [Velocity Game](https://github.com/Faris-IT/velocity-game) | Game | JavaScript, Canvas |
+| [Arena Game](https://github.com/Faris-IT/arena-game) | Game | JavaScript, Canvas |
+| [Shop Flutter](https://github.com/Faris-IT/shop_flutter) | Mobile | Flutter, Dart |
+| [Eco Venture](https://github.com/Faris-IT/eco-venture) | Web | Laravel, Filament |
+| [E-Ekskul](https://github.com/Faris-IT/e-ekskul) | Web | PHP, MySQL, Bootstrap |
+| [Lensa Teks](https://github.com/Faris-IT/lensa-teks) | Web / AI | Python, Streamlit, PaddleOCR |
+| [Web Portofolio](https://github.com/Faris-IT/portofolio) | Web | HTML, CSS, JavaScript |
 
 ## 🏆 Prestasi
 
